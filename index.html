@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stats Preview Card</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Lexend+Deca&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-[#090b1a] flex justify-center items-center min-h-screen font-[Inter]">
+
+  <!-- Card Container -->
+  <div class="bg-[#1b1938] text-white flex flex-col md:flex-row max-w-5xl rounded-lg overflow-hidden shadow-lg">
+
+    <!-- Left Text Section -->
+    <div class="p-14 flex flex-col justify-center md:w-1/2 text-center md:text-left">
+      <h1 class="text-3xl md:text-4xl font-bold mb-6">
+        Get <span class="text-[#aa5cdb]">insights</span> that help your business grow.
+      </h1>
+      <p class="text-gray-400 text-sm leading-relaxed  max-w-76 mb-10">
+        Discover the benefits of data analytics and make better decisions regarding revenue,
+        customer experience, and overall efficiency.
+      </p>
+
+      <!-- Stats -->
+      <div class="flex flex-col md:flex-row gap-6 md:gap-12 justify-center md:justify-start">
+        <div>
+          <h2 class="text-2xl font-bold">10k+</h2>
+          <p class="uppercase text-gray-400 text-xs tracking-widest">companies</p>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold">314</h2>
+          <p class="uppercase text-gray-400 text-xs tracking-widest">templates</p>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold">12m+</h2>
+          <p class="uppercase text-gray-400 text-xs tracking-widest">queries</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Image Section -->
+    <div class="relative md:w-1/2">
+      <img src="./images/image-header-desktop.jpg" 
+           alt="office team" class="w-full h-full object-cover opacity-60" />
+      <div class="absolute inset-0 bg-[#aa5cdb] opacity-60 mix-blend-multiply"></div>
+    </div>
+
+  </div>
+
+</body>
+</html>
